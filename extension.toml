@@ -1,0 +1,8 @@
+id = "dracula-clarity-theme"
+name = "Dracula Clarity"
+version = "0.1.0"
+schema_version = 1
+authors = [ "Ersan Karimi" ]
+description = "A personal twist on Dracula: charcoal nights, lavender code, and cyan sparks."
+repository = "https://github.com/ersankarimi/dracula-clarity"
+themes = [ "themes/dracula-clarity.json" ]

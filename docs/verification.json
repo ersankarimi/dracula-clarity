@@ -1,0 +1,194 @@
+{
+  "zedVersion": "1.32.0",
+  "schemaAndContrast": "passed in maintainer-supplied CLI output: schema, manifest, reproducible output, opaque surfaces and 488 configured color pairs; minimum checked text contrast 4.51:1. Not a complete WCAG audit.",
+  "effectivePaletteMigration": "passed: exact merged style equality; removed only old Dracula override after native activation",
+  "nativeVisualInspection": "maintainer supplied five updated screenshots; agent visually reviewed those files. Earlier native capture remains historical; no new UI session or behavior test was performed for this metadata update.",
+  "publicationCommitVerified": false,
+  "notes": [
+    "Publication requires verification of the exact release candidate.",
+    "This update captured the theme workspace, replaced the old asset and configured repository-local lint/format tooling.",
+    "No install, format, lint, build, check, remote setup, push or publication was performed.",
+    "Historical automated results remain separate from maintainer visual acceptance and the fresh screenshot.",
+    "Repository URL and five maintainer-supplied JPEGs were integrated locally; no install, format, build, checks, remote setup, commit, push or PR submission was performed for this handoff.",
+    "Maintainer supplied successful pnpm format and pnpm check output: lint clean, 488 configured pairs passed, minimum checked text contrast 4.51:1. Agent recorded results without rerunning checks."
+  ],
+  "publicationGuard": "not rerun after repository URL and JPEG references were updated; publicationCommitVerified remains false until the actual release candidate is tested",
+  "previousVerification": {
+    "schemaAndContrast": "passed: official schema, deterministic output, 349 configured pairs; minimum checked text 4.56:1",
+    "nativeVisualInspection": "passed historically: installed dev theme and inspected public Vue fixture in Zed 1.32.0; earlier capture archived locally when the public preview was refreshed"
+  },
+  "manualVisualReview": {
+    "status": "accepted",
+    "reportedBy": "maintainer",
+    "evidence": "Maintainer reported that everything was safe and the appearance matched their preference after the final theme refinements.",
+    "scope": "overall appearance after gutter, tab, selection, bracket, inlay-hint and Vue delimiter adjustments",
+    "boundary": "This is general visual acceptance, not individual execution evidence for every release-review case or an automated contrast report.",
+    "appliesTo": "maintainer reported the overall theme acceptable after the latest variable, parameter and JSON adjustments; individual cases and automated outputs remain separately recorded"
+  },
+  "preview": {
+    "path": "assets/preview-4.jpeg",
+    "status": "updated by maintainer; all five images visually reviewed by agent",
+    "method": "maintainer-supplied screenshots inspected as local images; no new captures or image edits by agent",
+    "workspace": "dracula-clarity only",
+    "images": [
+      {
+        "path": "assets/preview-4.jpeg",
+        "content": "Vue template, directives and variables; primary README preview"
+      },
+      {
+        "path": "assets/preview-3.jpeg",
+        "content": "TypeScript syntax and public sample data"
+      },
+      {
+        "path": "assets/preview-2.jpeg",
+        "content": "parameter references and inlay hints"
+      },
+      {
+        "path": "assets/preview-1.jpeg",
+        "content": "intentional TypeScript diagnostics in the diagnostics fixture"
+      },
+      {
+        "path": "assets/preview-5.jpeg",
+        "content": "nested comments, indentation and template expressions"
+      }
+    ],
+    "boundary": "Visual review of supplied screenshots is not an independent native behavior run, automated contrast report, or exact-commit release verification."
+  },
+  "reviewedRefinements": [
+    "darker gutter and clearer indent guides",
+    "separate local selection, other occurrences and symbol highlights",
+    "cool-toned bracket palette without error red",
+    "muted purple active tab and darker inactive tabs",
+    "distinct inlay-hint foreground and background with regular-weight italics; enabled hint categories retained",
+    "neutral punctuation.delimiter for Vue directive prefixes and other delimiters sharing that capture"
+  ],
+  "releaseTasks": [
+    "Commit and push the reviewed source and supplied assets to the public repository.",
+    "Test the exact release candidate in Zed and record its identity before enabling publicationCommitVerified.",
+    "Run the publication guard manually and prepare the registry submission after release verification."
+  ],
+  "environmentNote": "Zed 1.32.0 is the previously observed test version; the documentation update did not inspect the current application version.",
+  "exampleDiagnostics": {
+    "vueDependency": "not declared in the theme package and absent from its local node_modules at documentation review",
+    "interpretation": "An unresolved import for vue in the public Vue fixture requires an appropriate Vue project context; root pnpm install alone does not add an undeclared dependency.",
+    "boundary": "The current hover diagnostic was not inspected; this explanation applies if the underline reports an unresolved Vue import."
+  },
+  "tooling": {
+    "status": "format, lint and theme checks passed in maintainer-supplied output",
+    "eslint": "10.17.0",
+    "config": "@antfu/eslint-config 10.0.0 with bundled Stylistic",
+    "typescript": "5.9.3",
+    "style": "2 spaces, double quotes and semicolons in scripts",
+    "scope": "this theme repository only; project-local Zed and VS Code settings",
+    "lockfile": "read-only inspection found declared tooling versions in the root lockfile importer; no install or frozen-lockfile validation was run by agent",
+    "lastReportedResult": {
+      "status": "passed",
+      "commands": [
+        "pnpm format",
+        "pnpm check"
+      ],
+      "reportedDiagnostics": 0,
+      "evidence": "maintainer-supplied terminal output; no agent execution"
+    },
+    "notRunByAgent": [
+      "install",
+      "format",
+      "lint",
+      "build",
+      "check",
+      "check:publish"
+    ],
+    "previousReportedResult": {
+      "status": "failed before the patch",
+      "reportedDiagnostics": 5,
+      "rules": [
+        "ts/explicit-function-return-type",
+        "node/prefer-global/process"
+      ],
+      "sourceChanges": "explicit return types in three TypeScript examples and node:process imports in two ESM scripts",
+      "rerun": "pending maintainer format/check; not run by agent"
+    }
+  },
+  "latestRevision": {
+    "change": "lavender variables, white properties/members, cyan types and neutral plain template text",
+    "status": "maintainer accepted appearance and supplied successful current working-tree checks; exact release commit verification remains pending",
+    "scope": "theme syntax captures only; no grammar, language-server or global-setting changes",
+    "openLimitation": "regular value-import names share the variable capture in the native grammar; context-specific white imports are not implemented",
+    "notRunByAgent": [
+      "install",
+      "format",
+      "lint",
+      "build",
+      "check",
+      "native visual inspection"
+    ]
+  },
+  "semanticParameterReferences": {
+    "status": "configured; awaiting maintainer language-server restart and visual review",
+    "mode": "combined for JavaScript, TypeScript, TSX and Vue.js in this repository only",
+    "rule": "LSP parameter token -> variable.parameter",
+    "expected": "parameter references inside announce match the peach declarations; a separate outer const message stays lavender",
+    "boundary": "Requires server semantic-token support; Vue behavior not independently verified. Does not solve value-import capture separation.",
+    "notRunByAgent": [
+      "install",
+      "format",
+      "lint",
+      "build",
+      "check",
+      "native UI inspection"
+    ]
+  },
+  "jsonKeyRefinement": {
+    "capture": "property.json_key",
+    "color": "#8BE9FD",
+    "status": "overall appearance accepted by maintainer; current 488-pair check passed in supplied output",
+    "scope": "JSON/JSONC keys only; generic code properties and existing value/bracket colors unchanged",
+    "fixture": "examples/preview.jsonc",
+    "notRunByAgent": [
+      "install",
+      "format",
+      "lint",
+      "build",
+      "check",
+      "native UI inspection"
+    ]
+  },
+  "documentationUpdate": {
+    "scope": "personal-palette wording in manifest and README; contributor docs and GitHub-content guidance",
+    "themeColorsChanged": false,
+    "notRunByAgent": [
+      "install",
+      "format",
+      "lint",
+      "build",
+      "check",
+      "publish"
+    ]
+  },
+  "repository": {
+    "url": "https://github.com/ersankarimi/dracula-clarity",
+    "visibility": "public",
+    "status": "created by maintainer; source upload pending at metadata review",
+    "evidence": "GitHub connector repository metadata reported public visibility and size 0",
+    "localRemote": "none configured at read-only inspection; not changed by agent"
+  },
+  "latestAutomatedResult": {
+    "status": "passed",
+    "evidenceSource": "maintainer pasted terminal output in the release-preparation conversation",
+    "commands": [
+      "pnpm format",
+      "pnpm check"
+    ],
+    "format": "eslint . --fix completed without reported errors",
+    "lint": "eslint . --max-warnings=0 completed without reported errors",
+    "themeValidation": [
+      "official schema",
+      "manifest",
+      "reproducible output",
+      "opaque structural surfaces",
+      "488 configured color pairs"
+    ],
+    "minimumCheckedTextContrast": "4.51:1",
+    "boundary": "Result applies to the checked working tree, not yet to an identified release commit; no checks rerun by agent."
+  }
+}

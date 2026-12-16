@@ -1,0 +1,18 @@
+// Public color-preview data, not Zed settings.
+{
+  "name": "Dracula Clarity",
+  "appearance": "dark",
+  "enabled": true,
+  "version": 1,
+  "palette": {
+    "background": "#282A36",
+    "variable": "#C9A7FF",
+    "jsonKey": "#8BE9FD"
+  },
+  "features": [
+    "Readable keys",
+    "Layered surfaces",
+    "Distinct hints"
+  ],
+  "optionalAccent": null
+}
