@@ -1,94 +1,90 @@
 # Dracula Clarity
 
-A personal Dracula-inspired dark theme for Zed by **Ersan Karimi**.
+A personal take on Dracula for Zed by **Ersan Karimi**, with layered charcoal surfaces, lavender code, and cyan accents.
 
 I put this together while moving my day-to-day workflow to Zed. It reflects my preference for opaque charcoal
 surfaces, lavender variables, cyan accents, and a touch of purple in the interface. I'm sharing it in case the same
-combination suits your setup; the palette is a collection of my personal choices.
+combination suits your setup.
 
-Built on [Dracula for Zed](https://github.com/dracula/zed), with its original MIT attribution preserved. Dracula Clarity
-is an independently maintained variation.
+## Screenshots
 
-## Preview
-
-![Dracula Clarity in Zed with a public Vue example](assets/preview-4.jpeg)
-
-_Public sample files in the Dracula Clarity workspace, captured by the maintainer._
+![Dracula Clarity in Zed with a Vue example](screenshots/preview-4.jpeg)
 
 <details>
-<summary>More previews: TypeScript, hints, diagnostics, and indentation</summary>
+<summary>More screenshots</summary>
 
-### TypeScript syntax
+### TypeScript
 
-![TypeScript syntax with lavender variables and neutral properties](assets/preview-3.jpeg)
+![TypeScript syntax and public sample data](screenshots/preview-3.jpeg)
 
 ### Parameters and inlay hints
 
-![Peach parameter references and blue-slate inlay hint backgrounds](assets/preview-2.jpeg)
+![Parameter references and inlay hints](screenshots/preview-2.jpeg)
 
-### Intentional diagnostics
+### Diagnostics
 
-![TypeScript errors deliberately included in the diagnostics preview fixture](assets/preview-1.jpeg)
+![Intentional TypeScript errors used to preview diagnostic colors](screenshots/preview-1.jpeg)
 
-### Indentation and nested code
+### Indentation
 
-![Nested comments, indentation guides, and template expressions](assets/preview-5.jpeg)
+![Nested comments, indentation guides, and template expressions](screenshots/preview-5.jpeg)
 
 </details>
 
-## Palette and details
-
-- Dracula `#282A36` editor background with darker, opaque surrounding surfaces.
-- Purple active-tab backgrounds, a darker number gutter, and slate indentation guides.
-- Lavender variables, white properties and template prose, cyan types and JSON keys.
-- Green functions and directive arguments, yellow strings, and peach parameters.
-- Pale blue inlay hints on blue-slate backgrounds with italic text.
-- Separate selection and occurrence backgrounds, with cyan, purple, yellow, green and orange bracket accents.
-
-These colors depend on the syntax captures and semantic information supplied by the selected language and its server.
-The theme contains color and text styles; fonts, icons, language servers, formatters, and editor layout follow your own
-preferences.
+The screenshots use sample code from the theme's development. The diagnostic errors shown are intentional.
 
 ## Install locally
 
-Registry publication is being prepared. To use this version from [GitHub](https://github.com/ersankarimi/dracula-clarity):
-
-Clone or download the repository, then:
+Clone or download [this repository](https://github.com/ersankarimi/dracula-clarity), then:
 
 1. Open **Extensions** in Zed and choose **Install Dev Extension**.
 2. Select this repository's root directory.
 3. Open the theme selector and choose **Dracula Clarity**.
 
-No custom Zed build, Rust toolchain, or Node dependency installation is required to use the included theme JSON.
+The theme can be used as a local dev extension. It has not been submitted to the Zed extension registry.
 
-For inlay backgrounds, enable `inlay_hints.show_background`. For rainbow brackets, enable `colorize_brackets`.
-`semantic_tokens: "combined"` lets supporting language servers distinguish parameter references and other symbol roles.
-These are optional editor preferences; installing a theme does not apply them to your projects automatically.
+## Personal preferences
 
-If moving from personal Dracula overrides, review and remove only the old `theme_overrides.Dracula` entry after
-selecting Clarity. Keep unrelated settings. To roll back, select **Dracula** and uninstall **Dracula Clarity**; restore
-your saved override if you want the earlier custom palette.
+The palette includes lavender variables, neutral properties, cyan types and JSON keys, green functions, yellow strings,
+and peach parameters. Exact highlighting depends on the selected language and the information its server supplies.
 
-## Development and release notes
+For parameter-reference highlighting, rainbow brackets, and inlay backgrounds, these optional preferences can be added
+to your own Zed settings:
 
-The generated theme has been used locally in Zed 1.32.0. The maintainer has accepted the current overall appearance;
-manual acceptance and automated validation are documented separately. This is not a complete WCAG audit or a promise
-of identical highlighting across languages.
+```json
+{
+  "semantic_tokens": "combined",
+  "colorize_brackets": true,
+  "inlay_hints": {
+    "enabled": true,
+    "show_background": true
+  },
+  "global_lsp_settings": {
+    "semantic_token_rules": [
+      {
+        "token_type": "parameter",
+        "style": ["variable.parameter"]
+      }
+    ]
+  }
+}
+```
 
-- [Development, formatting, and sample files](docs/development.md)
-- [Visual design and language-highlighting limits](docs/visual-design.md)
-- [Verification record](docs/verification.md)
-- [Publishing and repository layout](docs/publishing.md)
-- [Changelog](CHANGELOG.md)
+Merge the settings you want with your existing preferences. The theme does not apply them automatically. If semantic
+colors do not refresh, use **editor: restart language server** in Zed's command palette.
 
-Source files, build scripts, checks and examples live in this repository so the palette can be maintained and rebuilt.
-The extension manifest points Zed to the generated `themes/dracula-clarity.json`. Installing the theme does not install
-this repository's ESLint setup or apply its development editor settings to another project.
+## Customize
+
+Edit `themes/dracula-clarity.json` directly to adjust colors and text styles. Reload the dev extension or restart Zed
+to view your changes. This repository has no build step or dependency installation requirement.
+
+The theme's identity and metadata are in `extension.toml`. Indentation and line endings are described in `.editorconfig`.
 
 ## Credits and license
 
-Personal palette adjustments and packaging by **Ersan Karimi**. The pinned base comes from Dracula for Zed,
-originally authored by Ben Hamment.
+This personal variation is based on [Dracula for Zed](https://github.com/dracula/zed), installed version 1.1.2,
+originally authored by Ben Hamment. Original theme copyright (c) 2023 Dracula Theme.
 
-MIT. The original copyright and permission notice are retained in [LICENSE](LICENSE). See
-[third-party notices](THIRD_PARTY_NOTICES.md) for source attribution.
+Palette adjustments and packaging copyright (c) 2026 **Ersan Karimi**.
+
+MIT. The original copyright and permission notice are preserved in [LICENSE](LICENSE).

@@ -422,8 +422,7 @@
         "vim.visual_line.background": "#bd93f9ff",
         "vim.visual_block.background": "#bd93f9ff",
         "vim.helix_normal.background": "#8be9fdff",
-        "vim.helix_select.background": "#50fa7bff",
-        "vim.mode.text": "#282a36ff"
+        "vim.helix_select.background": "#50fa7bff"
       }
     }
   ]

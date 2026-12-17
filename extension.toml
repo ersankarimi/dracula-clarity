@@ -3,6 +3,6 @@ name = "Dracula Clarity"
 version = "0.1.0"
 schema_version = 1
 authors = [ "Ersan Karimi" ]
-description = "A personal twist on Dracula: charcoal nights, lavender code, and cyan sparks."
+description = "Dracula with a personal touch: layered charcoal, lavender code, and cyan accents."
 repository = "https://github.com/ersankarimi/dracula-clarity"
 themes = [ "themes/dracula-clarity.json" ]
